@@ -19,3 +19,18 @@ public:
         cout << "Nombre: " << nombre << " , Nota: " << notaF << endl;
     }
 };
+
+class ListaEnlazada {
+private:
+    Estudiante* head; 
+
+    float sumarNotasRecursivo(Estudiante* actual) {
+        if (actual == nullptr) return 0; 
+        return actual->notaF + sumarNotasRecursivo(actual->siguiente);
+    }
+
+    int contarEstudiantesRecursivo(Estudiante* actual) {
+        if (actual == nullptr) return 0;
+        return 1 + contarEstudiantesRecursivo(actual->siguiente);
+    }
+}
