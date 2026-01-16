@@ -60,3 +60,19 @@ public:
         cout << "El promedio de notas es: " << (sumaTotal / totalEstudiantes) << endl;
     }
 };
+
+int main() {
+    ListaEnlazada lista;
+
+    lista.agregarEstudiante("Diego", 8.7);
+    lista.agregarEstudiante("Gerson", 9.2);
+    lista.agregarEstudiante("Ernesto", 7.9);
+
+    cout << "Lista de Estudiantes:" << endl;
+    lista.imprimirLista();
+
+    cout << "Promedio: " << endl;
+    lista.calcularPromedioRecursivo();
+
+    return 0;
+}
